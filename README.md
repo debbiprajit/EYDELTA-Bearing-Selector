@@ -1,4 +1,8 @@
-# Motor shaft bearing selector
+# EY Delta motor shaft bearing selector
+
+**Live website:** https://debbiprajit.github.io/EYDELTA-Bearing-Selector/
+· Uniform shaft: https://debbiprajit.github.io/EYDELTA-Bearing-Selector/
+· Stepped shaft: https://debbiprajit.github.io/EYDELTA-Bearing-Selector/stepped.html
 
 Web calculator that decides how many rolling bearings an electric motor shaft needs, where to place them, and which SKF bearing to use at each position.
 
